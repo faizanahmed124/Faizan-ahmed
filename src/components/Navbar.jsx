@@ -30,9 +30,11 @@ const NavbarContainer = styled.div`
 const NavLogo = styled(LinkR)`
   width: 80%;
   padding: 0 6px;
-  font-weight: 500;
+  font-weight: 700;
   font-size: 20px;
   text-decoration: none;
+  color: ${({ theme }) => theme.text_primary};
+  &:hover { color: ${({ theme }) => theme.primary}; }
 
 `;
 

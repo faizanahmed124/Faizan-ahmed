@@ -1,11 +1,11 @@
 export const darkTheme = {
   bg: "transparent",              // canvas shows through every section
-  bgLight: "rgba(26,26,46,0.55)",
+  bgLight: "rgba(18,18,20,0.62)",
   primary: "#A259FF",
   text_primary: "#EAEAEA",
   text_secondary: "#dddcdcff",
-  card: "rgba(30,30,47,0.75)",        // semi-transparent so bg shows
-  card_light: "rgba(42,42,64,0.75)",
+  card: "rgba(20,20,22,0.80)",        // matte, semi-transparent so bg shows
+  card_light: "rgba(32,32,35,0.80)",
   button: "#A259FF",
   white: "#FFFFFF",
   black: "#000000",

@@ -125,6 +125,7 @@ const CATEGORIES = [
   { key: "web app",    label: "Full Stack",    emoji: "🌐" },
   { key: "automation", label: "Automation / ERP", emoji: "🔄" },
   { key: "machine learning", label: "AI / ML", emoji: "🤖" },
+  { key: "robotics", label: "Robotics", emoji: "🦾" },
 ];
 
 const FilterBar = styled.div`
@@ -237,7 +238,7 @@ const Projects = () => {
         <Title>Projects</Title>
         <Desc>
           I have worked on a wide range of projects — from web apps to AI
-          systems and ERP automation. Here are some highlights.
+          systems, robotics and ERP automation. Here are some highlights.
         </Desc>
 
         {/* NDA Notice */}

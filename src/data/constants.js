@@ -4,19 +4,100 @@ import { Link } from "react-scroll";
 export const Bio = {
   name: "Faizan Ahmed",
   roles: [
+    "Automation Engineer",
+    "AI & Robotics Developer",
     "Automation Developer",
     "Software Developer",
     "Full Stack Developer",
     "Programmer",
   ],
   description:
-    "Software Engineer specializing in business automation, ERP systems & AI-integrated solutions — turning complex problems into smart digital workflows.",
+    "Software Engineer specializing in business automation, ERP systems, AI and robotics — from ERP workflows that run themselves to robots that plan, sense and learn.",
   github: "https://github.com/faizanahmed124",
   linkedin: "https://www.linkedin.com/in/faizanahmed1245/",
   insta: "https://www.instagram.com/faizan.ahmed16/",
   facebook: "https://www.facebook.com/profile.php?id=100091829953473&mibextid=ZbWKwL",
 };
 export const skills = [
+  {
+    title: "Backend",
+    skills: [
+      {
+        name: "Node.Js",
+        image: "https://nodejs.org/static/images/logo.svg",
+      },
+      {
+        name: "Javascript",
+
+      }, {
+        name: "Python ",
+
+      },
+      {
+        name: "Redis",
+
+      },
+      {
+        name: "Nginx",
+      },
+      {
+        name: "MariaDB",
+
+      },
+      {
+        name: "PostgreSQL",
+
+      }, {
+        name: "MongoDB",
+
+      },
+      {
+        name: "Django",
+
+      },
+      {
+        name: "Flask",
+
+      },
+
+      {
+        name: "Express.js",
+
+      }, {
+        name: "GraphQL",
+
+      },
+    ],
+  },
+  {
+    title: "AI & Robotics",
+    skills: [
+      { name: "NumPy" },
+      { name: "OpenCV" },
+      { name: "TensorFlow" },
+      { name: "Neural Networks (from scratch)" },
+      { name: "Computer Vision" },
+      { name: "Reinforcement Learning" },
+      { name: "A* Path Planning" },
+      { name: "Lidar Sensing & Mapping" },
+      { name: "Inverse Kinematics" },
+      { name: "Robot Simulation" },
+      { name: "Matplotlib" },
+    ],
+  },
+  {
+    title: "Automation & Integration",
+    skills: [
+      { name: "ERPNext Workflows" },
+      { name: "REST API Integration" },
+      { name: "Biometric Device Integration" },
+      { name: "FBR E-Invoicing" },
+      { name: "Web Scraping" },
+      { name: "Background Jobs & Scheduling" },
+      { name: "Process Automation" },
+      { name: "Bench CLI" },
+    ],
+  },
   {
     title: "Frontend",
     skills: [
@@ -74,58 +155,6 @@ export const skills = [
     ],
   },
   {
-    title: "Backend",
-    skills: [
-      {
-        name: "Node.Js",
-        image: "https://nodejs.org/static/images/logo.svg",
-      },
-      {
-        name: "Javascript",
-
-      }, {
-        name: "Python ",
-
-      },
-      {
-        name: "Redis",
-
-      },
-      {
-        name: "Nginx",
-      },
-      {
-        name: "MariaDB",
-
-      },
-      {
-        name: "PostgreSQL",
-
-      }, {
-        name: "MongoDB",
-
-      },
-      {
-        name: "Django",
-
-      },
-      {
-        name: "Flask",
-
-      },
-
-      {
-        name: "Express.js",
-
-      }, {
-        name: "GraphQL",
-
-      },
-    ],
-  },
-
-
-  {
     title: "Others",
     skills: [
       {
@@ -162,11 +191,46 @@ export const skills = [
 
 export const experiences = [
   {
+    id: 11,
+    img: "/nsa-logo.svg",
+    role: "Automation & ERP Developer",
+    company: "NSA Group",
+    desc: "Built automation on top of ERPNext/Frappe for a manufacturing business. Connected the production-floor machines to the ERP so that manufacturing machines now feed live production data straight into the system, replacing manual entry and giving management real-time visibility into output. Worked on the manufacturing workflows, integrations and custom modules that turn machine data into ERP records and reports.",
+    skills: [
+      "ERPNext",
+      "Frappe Framework",
+      "Python",
+      "Manufacturing",
+      "Machine Integration",
+      "Real-time Data",
+      "REST API",
+      "MariaDB",
+      "JavaScript",
+    ],
+  },
+  {
+    id: 10,
+    img: "/kerodevs-logo.svg",
+    role: "Full Stack & AI Developer",
+    company: "Kerodevs – HRMS",
+    desc: "Building Kerodevs HRMS, an HR, attendance and payroll product for Pakistani businesses. Delivered the FastAPI + PostgreSQL backend and React frontend, plus Pakistan-specific compliance (tax slabs, EOBI, PESSI/SESSI, bank payment files), an employee self-service portal with GPS and selfie punch, TOTP two-factor security, Urdu language support and signed licence keys. Also built a real-time face-attendance engine (OpenCV YuNet + SFace with anti-spoofing) that turns CCTV camera feeds into automatic check-ins.",
+    skills: [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "React Js",
+      "OpenCV",
+      "Face Recognition",
+      "HRMS",
+      "Payroll Compliance",
+      "Automation",
+    ],
+  },
+  {
     id: 0,
     img: 'data:image/png;base64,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',
     role: "Frappe Framework Developer",
     // company: "ATS Solutions",
-    date: "Feb 2025 - Present",
     desc: "Worked closely with the implementation team to develop, customize, and deploy ERPNext modules tailored to client requirements using the Frappe framework. My role involved designing and implementing features, optimizing performance, and ensuring seamless integration with existing systems. I also collaborated with cross-functional teams to gather requirements, troubleshoot issues, and provide technical support, enhancing the overall functionality and user experience of ERPNext solutions.",
     skills: [
       "Jinja2",
@@ -193,7 +257,6 @@ export const experiences = [
     img: "data:image/png;base64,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",
     role: "MernStack Developer",
     company: "Monmatics (ERP & CRM Solutions)",
-    date: "Octuber 2024 - January 2025",
     desc: "Worked as part of the development team on MonMatics, a unified business management platform integrating ERP, CRM, and HCM functionalities Developed and maintained responsive, scalable modules for sales, inventory, HR, accounting, and customer relationship management using the MERN stack (MongoDB, Express.js, React.js, Node.js Built dynamic frontend components in React.js and integrated them with secure backend APIs using Node.js and Express.js.",
     skills: [
       "ReactJS",
@@ -211,7 +274,6 @@ export const experiences = [
     img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFPRpeRO2ANNYdRkrGILYGtL6PgWui6FQ_Fg&s",
     role: "MernStack Developer Intern",
     company: "Buisness Solutions (Remote)",
-    date: "Octuber 2024 - January 2025",
     desc: "I have been  working remotely as a Fullstack Developer intern, gaining valuable experience in both frontend and backend technologies. My responsibilities include developing and maintaining web applications, working with JavaScript and React on the frontend, and leveraging Node.js, Express, and databases on the backend. This role allows me to understand the complete development process, from designing user interfaces to implementing server-side logic, while collaborating with the team virtually to deliver well-rounded solutions..",
     skills: [
       "ReactJS",
@@ -230,7 +292,6 @@ export const experiences = [
     img: "data:image/png;base64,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",
     role: "Frontend Developer",
     company: "Solutions waves  ",
-    date: "July 2024 - Sep 2024",
     desc: " I have been working as a Frontend Engineer at Solution Waves for the past three months, primarily focusing on JavaScript and React. During this time, I've gained hands-on experience in building dynamic, user-friendly web applications. I’ve contributed to developing responsive interfaces, optimizing performance, and improving the overall user experience. Working with the React ecosystem has allowed me to enhance my skills in component-based architecture, state management, and integrating APIs, while collaborating closely with a talented team to deliver high-quality digital solutions",
     skills: [
       "ReactJS",
@@ -250,7 +311,6 @@ export const experiences = [
   //   img: "https://firebasestorage.googleapis.com/v0/b/flexi-coding.appspot.com/o/flipr.jpeg?alt=media&token=1d72532a-45eb-4c1a-a81a-c9bed9fec543",
   //   role: "Fullstack Developer",
   //   company: "ATS Solutions ",
-  //   date: "Feb 2025 - Coninue",
   //   desc: "Currently, I am working as a Python Developer at ATS , where I design, develop, and maintain software solutions to streamline recruitment processes.  I collaborate with cross-functional teams, including backend engineers, frontend developers, and product managers, to deliver robust solutions that improve candidate tracking, resume parsing, and data analytics. Additionally,  My expertise in frameworks like Django and Flask, along with experience in RESTful APIs and cloud services, allows me to contribute effectively to building high-performance recruitment tools. Working at ATS has strengthened my problem-solving skills and deepened my understanding of how technology can transform HR and talent acquisition processes...",
   //   skills: [
   //     "HTML",
@@ -299,26 +359,47 @@ export const education = [
   },
 ];
 export const projects = [
-  // ==================== FRONTEND ====================
+  // ==================== ROBOTICS & AI ====================
   {
-    id: 11,
-    title: "Monmatics",
-    date: "",
+    id: 21,
+    title: "ArmLearn – Neural Inverse Kinematics for a Robot Arm",
+    date: "2026",
     description:
-      "The Monmatics ERP and CRM Software is designed to streamline business operations and customer relationships. The ERP module manages core processes like accounting, supply chain, and procurement, improving efficiency and decision-making.",
-    image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwdRO9P_Bhr8ax37hlRrwtcL_nfAvYxZOaKw&s",
+      "A 2-link robot arm that learns its own inverse kinematics with a neural network written from scratch in NumPy (hand-coded backprop + Adam, no PyTorch/TensorFlow). The network's prediction warm-starts a Jacobian-based solver, cutting iterations from ~43 to ~2 (20x fewer) while reaching exact solutions. The demo arm draws a heart using only the learned model (mean tracking error 2.1 cm). Includes unit tests, error-map evaluation and a documented limitation analysis.",
+    image: "/armlearn.gif",
     tags: [
-      "React Js",
-      "Javascript",
-      "Html",
-      "Tailwind Css",
-      "Redux",
-      "React Flow",
+      "Python",
+      "NumPy",
+      "Neural Networks",
+      "Inverse Kinematics",
+      "Robotics",
+      "Matplotlib",
+      "Pytest",
     ],
-    category: "frontend",
-    Link: "https://monmatics.com/",
+    category: "robotics",
+    github: "https://github.com/faizanahmed124/armlearn",
   },
+  {
+    id: 20,
+    title: "RoboNav – Lidar Navigation with A* Replanning & Q-Learning",
+    date: "2026",
+    description:
+      "A 2D mobile-robot simulator where a differential-drive robot explores an unknown map using a simulated 72-beam lidar, builds its own occupancy map on the fly and replans with A* whenever a new obstacle appears (147 replans in the demo, only ~12% longer than the optimal path). A pure-pursuit controller drives the robot, and a tabular Q-learning agent is included as a learning-based baseline to compare against classical planning. No ROS or GPU needed, fully tested.",
+    image: "/robonav.gif",
+    tags: [
+      "Python",
+      "A* Path Planning",
+      "Lidar",
+      "Reinforcement Learning",
+      "Q-Learning",
+      "Robotics",
+      "NumPy",
+    ],
+    category: "robotics",
+    github: "https://github.com/faizanahmed124/robonav",
+  },
+
+  // ==================== FRONTEND ====================
   {
     id: 12,
     title: "Appraisal Company – SEO Optimized Website",
@@ -363,25 +444,6 @@ export const projects = [
     tags: ["Next.js", "Shopify", "Full Stack", "Admin Dashboard", "JavaScript"],
     category: "backend",
     Link: "https://forty-shoes.vercel.app/",
-  },
-  {
-    id: 9,
-    title: "Ecommerce Website",
-    date: "",
-    description:
-      "I'm excited to share my new eCommerce website, dedicated to fresh fruits, vegetables, and organic products! Built using React.js and styled with Tailwind CSS, the site offers a sleek and responsive design that enhances the shopping experience. Users can easily browse through a vibrant selection of produce, ensuring they find the freshest items for their kitchens. With an intuitive interface and fast performance, shopping for healthy, organic products has never been easier. Check it out and embrace a healthier lifestyle!",
-    image:
-      "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/...",
-    tags: [
-      "React Js",
-      "MongoDb",
-      "Node Js",
-      "Express Js",
-      "Redux",
-    ],
-    category: "frontend",
-    LinkedIn:
-      "https://www.linkedin.com/posts/faizanahmed1245_frontend-backend-reactjs-activity-7242771969702543360-U7r5?utm_source=share&utm_medium=member_desktop",
   },
   {
     id: 12,
@@ -524,18 +586,6 @@ export const projects = [
     LinkedIn:
       "https://www.linkedin.com/posts/faizanahmed1245_html-css-javascript-activity-7219347469044764675-AqrC?utm_source=share&utm_medium=member_desktop",
     webapp: "https://podstream.netlify.app/",
-  },
-  {
-    id: 7,
-    title: "Task Management System",
-    date: "",
-    description:
-      "I developed a Task Management System clone that helps users efficiently organize, prioritize, and track tasks. The system enables task creation, assignment, deadlines, and progress monitoring, providing an intuitive interface for managing both individual and team workflows. This tool enhances productivity by streamlining task organization and ensuring timely completion.",
-    image: "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/...",
-    tags: ["React Js", "MongoDb", "Node Js", "Express Js", "Redux"],
-    category: "web app",
-    linkedin:
-      "https://www.linkedin.com/posts/faizanahmed1245_html5-css3-reactjs-activity-7220535921723514881-5ZSd?utm_source=share&utm_medium=member_desktop",
   },
   {
     id: 8,

@@ -37,16 +37,6 @@ const Company = styled.div`
     font-size: 12px;
   }
 `;
-const Date = styled.div`
-  font-size: 12px;
-  font-weight: 400px;
-  color: ${({ theme }) => theme.text_secondary + 80};
-
-  @media only screen and (max-width: 768px) {
-    font-size: 10px;
-  }
-`;
-
 const Description = styled.div`
   width: 100%;
   font-size: 15px;
@@ -108,14 +98,12 @@ const ExperienceCard = ({ experience }) => {
       contentArrowStyle={{
         borderRight: "7px solid  rgba(228, 13, 13, 0.3)",
       }}
-      date={experience?.date}
     >
       <Top>
        {/* //Image src={experience?.img} />// */}
         <Body>
           <Role>{experience?.role}</Role>
           <Company>{experience?.company}</Company>
-          <Date>{experience?.date}</Date>
         </Body>
       </Top>
       <Description>
